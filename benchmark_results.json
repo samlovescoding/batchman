@@ -1,0 +1,42 @@
+[
+  {
+    "workers": 1,
+    "total_time": 31.699823141098022,
+    "items_processed": 20,
+    "successful_items": 20,
+    "failed_items": 0,
+    "throughput": 0.6309183464834699,
+    "avg_response_time": 1.5849911570549011,
+    "success": true
+  },
+  {
+    "workers": 3,
+    "total_time": 29.277612686157227,
+    "items_processed": 20,
+    "successful_items": 20,
+    "failed_items": 0,
+    "throughput": 0.6831158064146472,
+    "avg_response_time": 1.4638806343078614,
+    "success": true
+  },
+  {
+    "workers": 5,
+    "total_time": 25.078123569488525,
+    "items_processed": 20,
+    "successful_items": 20,
+    "failed_items": 0,
+    "throughput": 0.7975078336535968,
+    "avg_response_time": 1.2539061784744263,
+    "success": true
+  },
+  {
+    "workers": 10,
+    "total_time": 26.208415269851685,
+    "items_processed": 20,
+    "successful_items": 20,
+    "failed_items": 0,
+    "throughput": 0.7631136714704987,
+    "avg_response_time": 1.3104207634925842,
+    "success": true
+  }
+]
